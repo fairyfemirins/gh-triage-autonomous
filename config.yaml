@@ -1,0 +1,27 @@
+label_keywords:
+  bug:
+    - "bug"
+    - "error"
+    - "crash"
+    - "not working"
+  enhancement:
+    - "feature"
+    - "request"
+    - "improve"
+    - "add"
+  question:
+    - "how"
+    - "why"
+    - "?"
+    - "help"
+
+assignment_rules:
+  - contributor: "user1"
+    activity_threshold: 5
+  - contributor: "user2"
+    activity_threshold: 3
+
+response_templates:
+  bug: "Thanks for reporting this bug! We'll investigate ASAP."
+  enhancement: "Thanks for the suggestion! We'll review it for future updates."
+  question: "Thanks for your question! We'll get back to you soon."
